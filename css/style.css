@@ -1,0 +1,240 @@
+/* ========== Global Styling ========== */
+body {
+    margin: 0;
+    font-family: "Alegreya Sans", sans-serif;
+}
+.clr-fix {
+    clear: both;
+}
+body h1, body h2, body h3, body h4, body a {
+    font-family: "Alegreya", serif;
+    font-weight: 400;
+}
+
+/* ========== Header Section ========== */
+#header {
+    background-image: url("../images/drew-coffman-1872.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 130vh;
+}
+
+/* Navbar */
+.nav-bar {
+    padding: 20px 75px;
+}
+.nav-bar .logo {
+    width: 55%;
+    display: inline-block;
+    vertical-align: middle;
+}
+.nav-bar .logo img{
+    width: 180px;
+}
+.nav-bar .links {
+    width: 44%;
+    display: inline-block;
+    /* padding-top: 10px; */
+}
+.nav-bar .links a {
+    padding-inline: 10px;
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+}
+
+/* Header Content */
+#header-container {
+    text-align: center;
+    margin-top: 160px;
+}
+.header-content {
+    color: white;
+}
+.header-content span {
+    font-size: 22px;
+}
+.header-content p {
+    font-size: 23px;
+    padding-bottom: 35px;
+}
+.header-content h1 {
+    font-size: 75px;
+    margin: 10px 0;
+}
+.header-content button {
+    padding: 20px 25px;
+    margin-inline: 10px;
+    background-color: transparent;
+    border-radius: 5px;
+    color: white;
+    font-weight: 700;
+}
+.header-content .btn-1 {
+    background-color: #8E7754;
+    border: 2px solid #8E7754;
+}
+.header-content .btn-2 {
+    border: 2px solid white;
+}
+
+/* ========== Shared Section Padding ========== */
+#whoweare-container,
+#ourlocation-container,
+#ourbaking-container,
+#contact-container,
+#about-container,
+#footer-container {
+    padding: 80px 75px;
+}
+
+/* ========== Who We Are Section ========== */
+#whoweare-container div,
+#ourlocation-container div {
+    width: 46%;
+    display: inline-block;
+    vertical-align: text-top;
+}
+.image-width {
+    width: 100%;
+}
+#whoweare-container .image {
+    margin-right: 70px;
+}
+.whoweare-content h2,
+.ourlocation-content h2,
+.ourbaking-description h2,
+.contact-content h2 {
+    font-size: 32px;
+}
+.whoweare-content p,
+.ourlocation-content p,
+#ourbaking-container p,
+.contact-content p,
+.whoweare-content table,
+.contact-content table {
+    font-size: 17px;
+    color: #686868;
+    line-height: 1.8;
+}
+.whoweare-content table img,
+.contact-content table img {
+    width: 30px;
+}
+.whoweare-content table td,
+.contact-content table td {
+    padding: 15px 15px 0 0;
+}
+
+/* ========== Our Location Section ========== */
+#ourlocation-container,
+#contact-container {
+    background-color: #F8F8F8;
+}
+.ourlocation-content {
+    padding-block: 40px;
+}
+#ourlocation-container .image {
+    margin-left: 70px;
+}
+
+/* ========== Our Baking Section ========== */
+.ourbaking-description,
+.cards-container .card {
+    text-align: center;
+}
+.ourbaking-description h2 {
+    margin-top: 0;
+}
+.ourbaking-description p {
+    padding-bottom: 40px;
+}
+.cards-container .first,
+.cards-container .second,
+.cards-container .third {
+    float: left;
+    width: calc((100% - 80px) / 3);
+}
+.cards-container .first,
+.cards-container .second {
+    margin-right: 40px;
+}
+.cards-container .third {
+    margin-right: 0;
+}
+.cards-container h3 {
+    font-size: 22px;
+}
+
+/* ========== Contact Information Section ========== */
+.contact-content,
+#contact-container .image {
+    float: left;
+    width: calc((100% - 70px) / 2);
+}
+#contact-container .image {
+    margin-left: 70px;
+}
+
+/* ========== About Section ========== */
+#about-container {
+    background-color: #403D38;
+    padding-block: 50px;
+}
+.section {
+    float: left;
+    width: calc((100% - 75px) / 4);
+    margin-right: 25px;
+}
+.section p,
+.last {
+    margin: 0;
+    font-size: 16px;
+    color: #969696;
+    line-height: 1.8;
+}
+.section h4 {
+    margin-top: 0;
+    font-size: 18px;
+    color: white;
+}
+.section td,
+.section div {
+    border-bottom: 1px solid #4A4742;
+    padding: 10px 0 10px 10px;
+}
+.last td img {
+    width: 30px;
+    vertical-align: middle;
+}
+.last td a {
+    text-decoration: none;
+    color: #969696;
+}
+.section .last-one {
+    border-bottom: none;
+}
+#about-container div.last {
+    margin-right: 0;
+}
+
+/* ========== Footer Section ========== */
+#footer-container {
+    background-color: #353330;
+    text-align: center;
+}
+.footer-logo {
+    width: 350px;
+    padding-bottom: 10px;
+}
+.footer-content p {
+    font-size: 15px;
+    color: #969696;
+    line-height: 1.8;
+    padding-bottom: 10px;
+}
+.social-links img {
+    width: 40px;
+    padding-inline: 3px;
+}
